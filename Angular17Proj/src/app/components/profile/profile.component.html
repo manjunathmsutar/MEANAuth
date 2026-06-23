@@ -1,0 +1,17 @@
+
+
+<div class="profile-container">
+  
+<h2>Profile Data</h2>
+<!-- <h2>{{role}}</h2> -->
+<div *ngIf="role ==='admin'; else loadingOrError ">
+      
+<p>{{userdata}}</p>    
+<button (click)="onlogout()">Logout</button>
+</div>
+
+<ng-template #loadingOrError>
+<p *ngIf="errormsg">{{errormsg}}</p>
+<p *ngIf="!errormsg">Loading Profile...</p>
+</ng-template>
+</div>

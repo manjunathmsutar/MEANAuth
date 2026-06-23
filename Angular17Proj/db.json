@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "rajkumar",
+      "email": "raj@test.com",
+      "password": "kunar@11",
+      "mobileno": "9856898956",
+      "gender": "male",
+      "address":"UP"
+    },
+    {
+      "id": "2",
+      "name": "rajkumar",
+      "email": "raj@test.com",
+      "password": "kunar@11",
+      "mobileno": "9856898956",
+      "gender": "male",
+      "address":"UP"
+    },
+    {
+      "id": "3",
+      "name": "rajkumar",
+      "email": "raj@test.com",
+      "password": "kunar@11",
+      "mobileno": "9856898956",
+      "gender": "male",
+      "address":"UP"
+    },
+    {
+      "id": "4",
+      "name": "rajkumar",
+      "email": "raj@test.com",
+      "password": "kunar@11",
+      "mobileno": "9856898956",
+      "gender": "male",
+      "address":"UP"
+    }
+    
+  ]  
+}
